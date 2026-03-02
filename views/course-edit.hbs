@@ -1,0 +1,20 @@
+<h1>Edit course {{course.title}} </h1>
+
+<form   action ='/courses/edit' method='POST'>
+    <div class="input-field ">
+        <input placeholder="title" id="title" name="title" type="text" class="validate" required value="{{course.title}}">
+        <label for="title">title</label>
+        <span class="helper-text" data-error="wrong title" data-success="right"></span>
+    </div>
+    <div class="input-field ">
+        <input placeholder="price" id="price" name="price" type="text" class="validate" required min="1" value="{{course.price}}">
+        <label for="price">price</label>
+        <span class="helper-text" data-error="wrong price" data-success="right"></span>
+    </div>
+    <div class="input-field ">
+        <input placeholder="img" id="img" name="img" type="text" class="validate" value="{{course.img}}">
+        <label for="img">img UTL</label>
+    </div>
+    <input type="hidden" name="id" value="{{course.id}}">
+    <button class="waves-effect waves-light btn">Edit</button>
+</form>

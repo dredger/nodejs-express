@@ -1,0 +1,25 @@
+{
+  "name": "NODEJS_EXPRESS",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "private": true,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.22.1",
+    "express-graphql": "^0.8.0",
+    "express-handlebars": "^3.0.2",
+    "graphql": "^14.2.1",
+    "mongoose": "^9.2.1",
+    "uuid": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

@@ -1,0 +1,20 @@
+
+add course
+
+<form   action ='/add' method='POST'>
+    <div class="input-field ">
+        <input placeholder="title" id="title" name="title" type="text" class="validate" required>
+        <label for="title">title</label>
+        <span class="helper-text" data-error="wrong title" data-success="right"></span>
+    </div>
+    <div class="input-field ">
+        <input placeholder="price" id="price" name="price" type="text" class="validate" required min="1">
+        <label for="price">price</label>
+        <span class="helper-text" data-error="wrong price" data-success="right"></span>
+    </div>
+    <div class="input-field ">
+        <input placeholder="img" id="img" name="img" type="text" class="validate">
+        <label for="img">img UTL</label>
+    </div>
+    <button class="waves-effect waves-light btn">button</button>
+</form>
